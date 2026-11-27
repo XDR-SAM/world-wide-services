@@ -1,0 +1,2268 @@
+{
+  "/": {
+    "html": "html/index.html",
+    "rsc": "assets/next-data/route.rsc.gz",
+    "status": 200
+  },
+  "/404": {
+    "html": "html/404/index.html",
+    "status": 404
+  },
+  "/about": {
+    "html": "html/about/index.html",
+    "rsc": "assets/next-data/about/route.rsc.gz",
+    "status": 200
+  },
+  "/anti-fraud-policy": {
+    "html": "html/anti-fraud-policy/index.html",
+    "rsc": "assets/next-data/anti-fraud-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/app": {
+    "html": "html/app/index.html",
+    "rsc": "assets/next-data/app/route.rsc.gz",
+    "status": 200
+  },
+  "/ar": {
+    "html": "html/ar/index.html",
+    "rsc": "assets/next-data/ar/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/about": {
+    "html": "html/ar/about/index.html",
+    "rsc": "assets/next-data/ar/about/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/anti-fraud-policy": {
+    "html": "html/ar/anti-fraud-policy/index.html",
+    "rsc": "assets/next-data/ar/anti-fraud-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/app": {
+    "html": "html/ar/app/index.html",
+    "rsc": "assets/next-data/ar/app/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog": {
+    "html": "html/ar/blog/index.html",
+    "rsc": "assets/next-data/ar/blog/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/albania-work-visa-2026": {
+    "html": "html/ar/blog/albania-work-visa-2026/index.html",
+    "rsc": "assets/next-data/ar/blog/albania-work-visa-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/family-reunification-europe-guide": {
+    "html": "html/ar/blog/family-reunification-europe-guide/index.html",
+    "rsc": "assets/next-data/ar/blog/family-reunification-europe-guide/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/first-7-days-in-poland-what-to-expect": {
+    "html": "html/ar/blog/first-7-days-in-poland-what-to-expect/index.html",
+    "rsc": "assets/next-data/ar/blog/first-7-days-in-poland-what-to-expect/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/first-month-working-in-poland": {
+    "html": "html/ar/blog/first-month-working-in-poland/index.html",
+    "rsc": "assets/next-data/ar/blog/first-month-working-in-poland/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/from-lagos-to-warsaw-chinedu-story": {
+    "html": "html/ar/blog/from-lagos-to-warsaw-chinedu-story/index.html",
+    "rsc": "assets/next-data/ar/blog/from-lagos-to-warsaw-chinedu-story/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/how-to-spot-fake-recruitment-agencies": {
+    "html": "html/ar/blog/how-to-spot-fake-recruitment-agencies/index.html",
+    "rsc": "assets/next-data/ar/blog/how-to-spot-fake-recruitment-agencies/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/poland-immigration-rules-2025-2026": {
+    "html": "html/ar/blog/poland-immigration-rules-2025-2026/index.html",
+    "rsc": "assets/next-data/ar/blog/poland-immigration-rules-2025-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/poland-vs-serbia-vs-albania-comparison": {
+    "html": "html/ar/blog/poland-vs-serbia-vs-albania-comparison/index.html",
+    "rsc": "assets/next-data/ar/blog/poland-vs-serbia-vs-albania-comparison/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/real-cost-of-working-in-europe-earn-and-spend": {
+    "html": "html/ar/blog/real-cost-of-working-in-europe-earn-and-spend/index.html",
+    "rsc": "assets/next-data/ar/blog/real-cost-of-working-in-europe-earn-and-spend/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/salary-guide-poland-2026": {
+    "html": "html/ar/blog/salary-guide-poland-2026/index.html",
+    "rsc": "assets/next-data/ar/blog/salary-guide-poland-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/scam-warning": {
+    "html": "html/ar/blog/scam-warning/index.html",
+    "rsc": "assets/next-data/ar/blog/scam-warning/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/serbia-19-day-work-permit": {
+    "html": "html/ar/blog/serbia-19-day-work-permit/index.html",
+    "rsc": "assets/next-data/ar/blog/serbia-19-day-work-permit/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/success-stories": {
+    "html": "html/ar/blog/success-stories/index.html",
+    "rsc": "assets/next-data/ar/blog/success-stories/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/top-5-industries-hiring-foreign-workers-europe": {
+    "html": "html/ar/blog/top-5-industries-hiring-foreign-workers-europe/index.html",
+    "rsc": "assets/next-data/ar/blog/top-5-industries-hiring-foreign-workers-europe/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/what-is-kraz-license": {
+    "html": "html/ar/blog/what-is-kraz-license/index.html",
+    "rsc": "assets/next-data/ar/blog/what-is-kraz-license/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/work-permit-poland-2026-guide": {
+    "html": "html/ar/blog/work-permit-poland-2026-guide/index.html",
+    "rsc": "assets/next-data/ar/blog/work-permit-poland-2026-guide/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/work-visa-documents-checklist": {
+    "html": "html/ar/blog/work-visa-documents-checklist/index.html",
+    "rsc": "assets/next-data/ar/blog/work-visa-documents-checklist/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/work-visa-rejection-mistakes": {
+    "html": "html/ar/blog/work-visa-rejection-mistakes/index.html",
+    "rsc": "assets/next-data/ar/blog/work-visa-rejection-mistakes/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/blog/working-in-serbia-2026": {
+    "html": "html/ar/blog/working-in-serbia-2026/index.html",
+    "rsc": "assets/next-data/ar/blog/working-in-serbia-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/careers": {
+    "html": "html/ar/careers/index.html",
+    "rsc": "assets/next-data/ar/careers/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/contact": {
+    "html": "html/ar/contact/index.html",
+    "rsc": "assets/next-data/ar/contact/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/cookie-policy": {
+    "html": "html/ar/cookie-policy/index.html",
+    "rsc": "assets/next-data/ar/cookie-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/countries/albania": {
+    "html": "html/ar/countries/albania/index.html",
+    "rsc": "assets/next-data/ar/countries/albania/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/countries/lithuania": {
+    "html": "html/ar/countries/lithuania/index.html",
+    "rsc": "assets/next-data/ar/countries/lithuania/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/countries/moldova": {
+    "html": "html/ar/countries/moldova/index.html",
+    "rsc": "assets/next-data/ar/countries/moldova/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/countries/poland": {
+    "html": "html/ar/countries/poland/index.html",
+    "rsc": "assets/next-data/ar/countries/poland/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/countries/serbia": {
+    "html": "html/ar/countries/serbia/index.html",
+    "rsc": "assets/next-data/ar/countries/serbia/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/countries/ukraine": {
+    "html": "html/ar/countries/ukraine/index.html",
+    "rsc": "assets/next-data/ar/countries/ukraine/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/disclaimer": {
+    "html": "html/ar/disclaimer/index.html",
+    "rsc": "assets/next-data/ar/disclaimer/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/document-checklist": {
+    "html": "html/ar/document-checklist/index.html",
+    "rsc": "assets/next-data/ar/document-checklist/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/faq": {
+    "html": "html/ar/faq/index.html",
+    "rsc": "assets/next-data/ar/faq/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/free-assessment": {
+    "html": "html/ar/free-assessment/index.html",
+    "rsc": "assets/next-data/ar/free-assessment/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/jobs": {
+    "html": "html/ar/jobs/index.html",
+    "rsc": "assets/next-data/ar/jobs/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/legal": {
+    "html": "html/ar/legal/index.html",
+    "rsc": "assets/next-data/ar/legal/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/markets/ghana": {
+    "html": "html/ar/markets/ghana/index.html",
+    "rsc": "assets/next-data/ar/markets/ghana/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/markets/kenya-uganda": {
+    "html": "html/ar/markets/kenya-uganda/index.html",
+    "rsc": "assets/next-data/ar/markets/kenya-uganda/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/markets/nigeria": {
+    "html": "html/ar/markets/nigeria/index.html",
+    "rsc": "assets/next-data/ar/markets/nigeria/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/markets/philippines": {
+    "html": "html/ar/markets/philippines/index.html",
+    "rsc": "assets/next-data/ar/markets/philippines/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/markets/rwanda": {
+    "html": "html/ar/markets/rwanda/index.html",
+    "rsc": "assets/next-data/ar/markets/rwanda/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/markets/south-africa": {
+    "html": "html/ar/markets/south-africa/index.html",
+    "rsc": "assets/next-data/ar/markets/south-africa/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/markets/tanzania": {
+    "html": "html/ar/markets/tanzania/index.html",
+    "rsc": "assets/next-data/ar/markets/tanzania/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/markets/zimbabwe": {
+    "html": "html/ar/markets/zimbabwe/index.html",
+    "rsc": "assets/next-data/ar/markets/zimbabwe/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/offices": {
+    "html": "html/ar/offices/index.html",
+    "rsc": "assets/next-data/ar/offices/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/partners": {
+    "html": "html/ar/partners/index.html",
+    "rsc": "assets/next-data/ar/partners/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/partners/employers": {
+    "html": "html/ar/partners/employers/index.html",
+    "rsc": "assets/next-data/ar/partners/employers/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/partners/network": {
+    "html": "html/ar/partners/network/index.html",
+    "rsc": "assets/next-data/ar/partners/network/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/portal/login": {
+    "html": "html/ar/portal/login/index.html",
+    "status": 404
+  },
+  "/ar/privacy-policy": {
+    "html": "html/ar/privacy-policy/index.html",
+    "rsc": "assets/next-data/ar/privacy-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/refund-policy": {
+    "html": "html/ar/refund-policy/index.html",
+    "rsc": "assets/next-data/ar/refund-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team": {
+    "html": "html/ar/team/index.html",
+    "rsc": "assets/next-data/ar/team/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/abdul-majeed-olanrewaju-junaid": {
+    "html": "html/ar/team/abdul-majeed-olanrewaju-junaid/index.html",
+    "rsc": "assets/next-data/ar/team/abdul-majeed-olanrewaju-junaid/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/alexandra-donchenko": {
+    "html": "html/ar/team/alexandra-donchenko/index.html",
+    "rsc": "assets/next-data/ar/team/alexandra-donchenko/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/anastasiia-butkova": {
+    "html": "html/ar/team/anastasiia-butkova/index.html",
+    "rsc": "assets/next-data/ar/team/anastasiia-butkova/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/andriy-ponomarenko": {
+    "html": "html/ar/team/andriy-ponomarenko/index.html",
+    "rsc": "assets/next-data/ar/team/andriy-ponomarenko/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/bale-adela-alembo": {
+    "html": "html/ar/team/bale-adela-alembo/index.html",
+    "rsc": "assets/next-data/ar/team/bale-adela-alembo/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/blessing-emmanuel": {
+    "html": "html/ar/team/blessing-emmanuel/index.html",
+    "rsc": "assets/next-data/ar/team/blessing-emmanuel/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/dana-matata": {
+    "html": "html/ar/team/dana-matata/index.html",
+    "rsc": "assets/next-data/ar/team/dana-matata/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/danylo-kulakov": {
+    "html": "html/ar/team/danylo-kulakov/index.html",
+    "rsc": "assets/next-data/ar/team/danylo-kulakov/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/daryna-yakymenko": {
+    "html": "html/ar/team/daryna-yakymenko/index.html",
+    "rsc": "assets/next-data/ar/team/daryna-yakymenko/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/desmond-danso": {
+    "html": "html/ar/team/desmond-danso/index.html",
+    "rsc": "assets/next-data/ar/team/desmond-danso/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/elmira-petrovska": {
+    "html": "html/ar/team/elmira-petrovska/index.html",
+    "rsc": "assets/next-data/ar/team/elmira-petrovska/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/evheniy-petrovskyi": {
+    "html": "html/ar/team/evheniy-petrovskyi/index.html",
+    "rsc": "assets/next-data/ar/team/evheniy-petrovskyi/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/georges-bou-karim": {
+    "html": "html/ar/team/georges-bou-karim/index.html",
+    "rsc": "assets/next-data/ar/team/georges-bou-karim/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/gleb-petrovskiy": {
+    "html": "html/ar/team/gleb-petrovskiy/index.html",
+    "rsc": "assets/next-data/ar/team/gleb-petrovskiy/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/iwu-declan-ikechukwu": {
+    "html": "html/ar/team/iwu-declan-ikechukwu/index.html",
+    "rsc": "assets/next-data/ar/team/iwu-declan-ikechukwu/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/john-martey-adjanor": {
+    "html": "html/ar/team/john-martey-adjanor/index.html",
+    "rsc": "assets/next-data/ar/team/john-martey-adjanor/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/joy-ojonuyo-emmanuel": {
+    "html": "html/ar/team/joy-ojonuyo-emmanuel/index.html",
+    "rsc": "assets/next-data/ar/team/joy-ojonuyo-emmanuel/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/karim-bukarim": {
+    "html": "html/ar/team/karim-bukarim/index.html",
+    "rsc": "assets/next-data/ar/team/karim-bukarim/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/kateryna-shevchuk": {
+    "html": "html/ar/team/kateryna-shevchuk/index.html",
+    "rsc": "assets/next-data/ar/team/kateryna-shevchuk/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/kelvin-adjei": {
+    "html": "html/ar/team/kelvin-adjei/index.html",
+    "rsc": "assets/next-data/ar/team/kelvin-adjei/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/kelvin-ebi-alador": {
+    "html": "html/ar/team/kelvin-ebi-alador/index.html",
+    "rsc": "assets/next-data/ar/team/kelvin-ebi-alador/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/layomi-busola-adesina": {
+    "html": "html/ar/team/layomi-busola-adesina/index.html",
+    "rsc": "assets/next-data/ar/team/layomi-busola-adesina/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/maksym-holovatyi": {
+    "html": "html/ar/team/maksym-holovatyi/index.html",
+    "rsc": "assets/next-data/ar/team/maksym-holovatyi/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/marina-malygina": {
+    "html": "html/ar/team/marina-malygina/index.html",
+    "rsc": "assets/next-data/ar/team/marina-malygina/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/md-emdadur-rahman": {
+    "html": "html/ar/team/md-emdadur-rahman/index.html",
+    "rsc": "assets/next-data/ar/team/md-emdadur-rahman/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/richardson-effah": {
+    "html": "html/ar/team/richardson-effah/index.html",
+    "rsc": "assets/next-data/ar/team/richardson-effah/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/rosemary-ansa": {
+    "html": "html/ar/team/rosemary-ansa/index.html",
+    "rsc": "assets/next-data/ar/team/rosemary-ansa/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/tatiana-topchii": {
+    "html": "html/ar/team/tatiana-topchii/index.html",
+    "rsc": "assets/next-data/ar/team/tatiana-topchii/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/tetiana-donkohlova": {
+    "html": "html/ar/team/tetiana-donkohlova/index.html",
+    "rsc": "assets/next-data/ar/team/tetiana-donkohlova/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/tetyana-romashova": {
+    "html": "html/ar/team/tetyana-romashova/index.html",
+    "rsc": "assets/next-data/ar/team/tetyana-romashova/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/viktoriya-danyliuk": {
+    "html": "html/ar/team/viktoriya-danyliuk/index.html",
+    "rsc": "assets/next-data/ar/team/viktoriya-danyliuk/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/william-kwasi-asare": {
+    "html": "html/ar/team/william-kwasi-asare/index.html",
+    "rsc": "assets/next-data/ar/team/william-kwasi-asare/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/team/yevheniy-valko": {
+    "html": "html/ar/team/yevheniy-valko/index.html",
+    "rsc": "assets/next-data/ar/team/yevheniy-valko/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/terms": {
+    "html": "html/ar/terms/index.html",
+    "rsc": "assets/next-data/ar/terms/route.rsc.gz",
+    "status": 200
+  },
+  "/ar/verify": {
+    "html": "html/ar/verify/index.html",
+    "rsc": "assets/next-data/ar/verify/route.rsc.gz",
+    "status": 200
+  },
+  "/blog": {
+    "html": "html/blog/index.html",
+    "rsc": "assets/next-data/blog/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/albania-work-visa-2026": {
+    "html": "html/blog/albania-work-visa-2026/index.html",
+    "rsc": "assets/next-data/blog/albania-work-visa-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/family-reunification-europe-guide": {
+    "html": "html/blog/family-reunification-europe-guide/index.html",
+    "rsc": "assets/next-data/blog/family-reunification-europe-guide/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/first-7-days-in-poland-what-to-expect": {
+    "html": "html/blog/first-7-days-in-poland-what-to-expect/index.html",
+    "rsc": "assets/next-data/blog/first-7-days-in-poland-what-to-expect/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/first-month-working-in-poland": {
+    "html": "html/blog/first-month-working-in-poland/index.html",
+    "rsc": "assets/next-data/blog/first-month-working-in-poland/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/from-lagos-to-warsaw-chinedu-story": {
+    "html": "html/blog/from-lagos-to-warsaw-chinedu-story/index.html",
+    "rsc": "assets/next-data/blog/from-lagos-to-warsaw-chinedu-story/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/how-to-spot-fake-recruitment-agencies": {
+    "html": "html/blog/how-to-spot-fake-recruitment-agencies/index.html",
+    "status": 404
+  },
+  "/blog/poland-immigration-rules-2025-2026": {
+    "html": "html/blog/poland-immigration-rules-2025-2026/index.html",
+    "status": 404
+  },
+  "/blog/poland-vs-serbia-vs-albania-comparison": {
+    "html": "html/blog/poland-vs-serbia-vs-albania-comparison/index.html",
+    "rsc": "assets/next-data/blog/poland-vs-serbia-vs-albania-comparison/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/real-cost-of-working-in-europe-earn-and-spend": {
+    "html": "html/blog/real-cost-of-working-in-europe-earn-and-spend/index.html",
+    "rsc": "assets/next-data/blog/real-cost-of-working-in-europe-earn-and-spend/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/salary-guide-poland-2026": {
+    "html": "html/blog/salary-guide-poland-2026/index.html",
+    "rsc": "assets/next-data/blog/salary-guide-poland-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/scam-warning": {
+    "html": "html/blog/scam-warning/index.html",
+    "rsc": "assets/next-data/blog/scam-warning/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/serbia-19-day-work-permit": {
+    "html": "html/blog/serbia-19-day-work-permit/index.html",
+    "rsc": "assets/next-data/blog/serbia-19-day-work-permit/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/success-stories": {
+    "html": "html/blog/success-stories/index.html",
+    "rsc": "assets/next-data/blog/success-stories/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/top-5-industries-hiring-foreign-workers-europe": {
+    "html": "html/blog/top-5-industries-hiring-foreign-workers-europe/index.html",
+    "rsc": "assets/next-data/blog/top-5-industries-hiring-foreign-workers-europe/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/what-is-kraz-license": {
+    "html": "html/blog/what-is-kraz-license/index.html",
+    "rsc": "assets/next-data/blog/what-is-kraz-license/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/work-permit-poland-2026-guide": {
+    "html": "html/blog/work-permit-poland-2026-guide/index.html",
+    "rsc": "assets/next-data/blog/work-permit-poland-2026-guide/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/work-visa-documents-checklist": {
+    "html": "html/blog/work-visa-documents-checklist/index.html",
+    "rsc": "assets/next-data/blog/work-visa-documents-checklist/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/work-visa-rejection-mistakes": {
+    "html": "html/blog/work-visa-rejection-mistakes/index.html",
+    "rsc": "assets/next-data/blog/work-visa-rejection-mistakes/route.rsc.gz",
+    "status": 200
+  },
+  "/blog/working-in-serbia-2026": {
+    "html": "html/blog/working-in-serbia-2026/index.html",
+    "rsc": "assets/next-data/blog/working-in-serbia-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/careers": {
+    "html": "html/careers/index.html",
+    "rsc": "assets/next-data/careers/route.rsc.gz",
+    "status": 200
+  },
+  "/contact": {
+    "html": "html/contact/index.html",
+    "rsc": "assets/next-data/contact/route.rsc.gz",
+    "status": 200
+  },
+  "/cookie-policy": {
+    "html": "html/cookie-policy/index.html",
+    "rsc": "assets/next-data/cookie-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/countries/albania": {
+    "html": "html/countries/albania/index.html",
+    "rsc": "assets/next-data/countries/albania/route.rsc.gz",
+    "status": 200
+  },
+  "/countries/lithuania": {
+    "html": "html/countries/lithuania/index.html",
+    "rsc": "assets/next-data/countries/lithuania/route.rsc.gz",
+    "status": 200
+  },
+  "/countries/moldova": {
+    "html": "html/countries/moldova/index.html",
+    "rsc": "assets/next-data/countries/moldova/route.rsc.gz",
+    "status": 200
+  },
+  "/countries/poland": {
+    "html": "html/countries/poland/index.html",
+    "rsc": "assets/next-data/countries/poland/route.rsc.gz",
+    "status": 200
+  },
+  "/countries/serbia": {
+    "html": "html/countries/serbia/index.html",
+    "rsc": "assets/next-data/countries/serbia/route.rsc.gz",
+    "status": 200
+  },
+  "/countries/ukraine": {
+    "html": "html/countries/ukraine/index.html",
+    "rsc": "assets/next-data/countries/ukraine/route.rsc.gz",
+    "status": 200
+  },
+  "/disclaimer": {
+    "html": "html/disclaimer/index.html",
+    "rsc": "assets/next-data/disclaimer/route.rsc.gz",
+    "status": 200
+  },
+  "/document-checklist": {
+    "html": "html/document-checklist/index.html",
+    "rsc": "assets/next-data/document-checklist/route.rsc.gz",
+    "status": 200
+  },
+  "/faq": {
+    "html": "html/faq/index.html",
+    "rsc": "assets/next-data/faq/route.rsc.gz",
+    "status": 200
+  },
+  "/fr": {
+    "html": "html/fr/index.html",
+    "rsc": "assets/next-data/fr/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/about": {
+    "html": "html/fr/about/index.html",
+    "rsc": "assets/next-data/fr/about/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/anti-fraud-policy": {
+    "html": "html/fr/anti-fraud-policy/index.html",
+    "rsc": "assets/next-data/fr/anti-fraud-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/app": {
+    "html": "html/fr/app/index.html",
+    "rsc": "assets/next-data/fr/app/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog": {
+    "html": "html/fr/blog/index.html",
+    "rsc": "assets/next-data/fr/blog/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/albania-work-visa-2026": {
+    "html": "html/fr/blog/albania-work-visa-2026/index.html",
+    "rsc": "assets/next-data/fr/blog/albania-work-visa-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/family-reunification-europe-guide": {
+    "html": "html/fr/blog/family-reunification-europe-guide/index.html",
+    "rsc": "assets/next-data/fr/blog/family-reunification-europe-guide/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/first-7-days-in-poland-what-to-expect": {
+    "html": "html/fr/blog/first-7-days-in-poland-what-to-expect/index.html",
+    "rsc": "assets/next-data/fr/blog/first-7-days-in-poland-what-to-expect/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/first-month-working-in-poland": {
+    "html": "html/fr/blog/first-month-working-in-poland/index.html",
+    "rsc": "assets/next-data/fr/blog/first-month-working-in-poland/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/from-lagos-to-warsaw-chinedu-story": {
+    "html": "html/fr/blog/from-lagos-to-warsaw-chinedu-story/index.html",
+    "rsc": "assets/next-data/fr/blog/from-lagos-to-warsaw-chinedu-story/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/how-to-spot-fake-recruitment-agencies": {
+    "html": "html/fr/blog/how-to-spot-fake-recruitment-agencies/index.html",
+    "rsc": "assets/next-data/fr/blog/how-to-spot-fake-recruitment-agencies/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/poland-immigration-rules-2025-2026": {
+    "html": "html/fr/blog/poland-immigration-rules-2025-2026/index.html",
+    "rsc": "assets/next-data/fr/blog/poland-immigration-rules-2025-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/poland-vs-serbia-vs-albania-comparison": {
+    "html": "html/fr/blog/poland-vs-serbia-vs-albania-comparison/index.html",
+    "rsc": "assets/next-data/fr/blog/poland-vs-serbia-vs-albania-comparison/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/real-cost-of-working-in-europe-earn-and-spend": {
+    "html": "html/fr/blog/real-cost-of-working-in-europe-earn-and-spend/index.html",
+    "rsc": "assets/next-data/fr/blog/real-cost-of-working-in-europe-earn-and-spend/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/salary-guide-poland-2026": {
+    "html": "html/fr/blog/salary-guide-poland-2026/index.html",
+    "rsc": "assets/next-data/fr/blog/salary-guide-poland-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/scam-warning": {
+    "html": "html/fr/blog/scam-warning/index.html",
+    "rsc": "assets/next-data/fr/blog/scam-warning/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/serbia-19-day-work-permit": {
+    "html": "html/fr/blog/serbia-19-day-work-permit/index.html",
+    "rsc": "assets/next-data/fr/blog/serbia-19-day-work-permit/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/success-stories": {
+    "html": "html/fr/blog/success-stories/index.html",
+    "rsc": "assets/next-data/fr/blog/success-stories/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/top-5-industries-hiring-foreign-workers-europe": {
+    "html": "html/fr/blog/top-5-industries-hiring-foreign-workers-europe/index.html",
+    "rsc": "assets/next-data/fr/blog/top-5-industries-hiring-foreign-workers-europe/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/what-is-kraz-license": {
+    "html": "html/fr/blog/what-is-kraz-license/index.html",
+    "rsc": "assets/next-data/fr/blog/what-is-kraz-license/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/work-permit-poland-2026-guide": {
+    "html": "html/fr/blog/work-permit-poland-2026-guide/index.html",
+    "rsc": "assets/next-data/fr/blog/work-permit-poland-2026-guide/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/work-visa-documents-checklist": {
+    "html": "html/fr/blog/work-visa-documents-checklist/index.html",
+    "rsc": "assets/next-data/fr/blog/work-visa-documents-checklist/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/work-visa-rejection-mistakes": {
+    "html": "html/fr/blog/work-visa-rejection-mistakes/index.html",
+    "rsc": "assets/next-data/fr/blog/work-visa-rejection-mistakes/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/blog/working-in-serbia-2026": {
+    "html": "html/fr/blog/working-in-serbia-2026/index.html",
+    "rsc": "assets/next-data/fr/blog/working-in-serbia-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/careers": {
+    "html": "html/fr/careers/index.html",
+    "rsc": "assets/next-data/fr/careers/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/contact": {
+    "html": "html/fr/contact/index.html",
+    "rsc": "assets/next-data/fr/contact/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/cookie-policy": {
+    "html": "html/fr/cookie-policy/index.html",
+    "rsc": "assets/next-data/fr/cookie-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/countries/albania": {
+    "html": "html/fr/countries/albania/index.html",
+    "rsc": "assets/next-data/fr/countries/albania/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/countries/lithuania": {
+    "html": "html/fr/countries/lithuania/index.html",
+    "rsc": "assets/next-data/fr/countries/lithuania/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/countries/moldova": {
+    "html": "html/fr/countries/moldova/index.html",
+    "rsc": "assets/next-data/fr/countries/moldova/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/countries/poland": {
+    "html": "html/fr/countries/poland/index.html",
+    "rsc": "assets/next-data/fr/countries/poland/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/countries/serbia": {
+    "html": "html/fr/countries/serbia/index.html",
+    "rsc": "assets/next-data/fr/countries/serbia/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/countries/ukraine": {
+    "html": "html/fr/countries/ukraine/index.html",
+    "rsc": "assets/next-data/fr/countries/ukraine/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/disclaimer": {
+    "html": "html/fr/disclaimer/index.html",
+    "rsc": "assets/next-data/fr/disclaimer/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/document-checklist": {
+    "html": "html/fr/document-checklist/index.html",
+    "rsc": "assets/next-data/fr/document-checklist/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/faq": {
+    "html": "html/fr/faq/index.html",
+    "rsc": "assets/next-data/fr/faq/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/free-assessment": {
+    "html": "html/fr/free-assessment/index.html",
+    "rsc": "assets/next-data/fr/free-assessment/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/jobs": {
+    "html": "html/fr/jobs/index.html",
+    "rsc": "assets/next-data/fr/jobs/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/legal": {
+    "html": "html/fr/legal/index.html",
+    "rsc": "assets/next-data/fr/legal/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/markets/ghana": {
+    "html": "html/fr/markets/ghana/index.html",
+    "rsc": "assets/next-data/fr/markets/ghana/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/markets/kenya-uganda": {
+    "html": "html/fr/markets/kenya-uganda/index.html",
+    "rsc": "assets/next-data/fr/markets/kenya-uganda/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/markets/nigeria": {
+    "html": "html/fr/markets/nigeria/index.html",
+    "rsc": "assets/next-data/fr/markets/nigeria/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/markets/philippines": {
+    "html": "html/fr/markets/philippines/index.html",
+    "rsc": "assets/next-data/fr/markets/philippines/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/markets/rwanda": {
+    "html": "html/fr/markets/rwanda/index.html",
+    "rsc": "assets/next-data/fr/markets/rwanda/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/markets/south-africa": {
+    "html": "html/fr/markets/south-africa/index.html",
+    "rsc": "assets/next-data/fr/markets/south-africa/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/markets/tanzania": {
+    "html": "html/fr/markets/tanzania/index.html",
+    "rsc": "assets/next-data/fr/markets/tanzania/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/markets/zimbabwe": {
+    "html": "html/fr/markets/zimbabwe/index.html",
+    "rsc": "assets/next-data/fr/markets/zimbabwe/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/offices": {
+    "html": "html/fr/offices/index.html",
+    "rsc": "assets/next-data/fr/offices/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/partners": {
+    "html": "html/fr/partners/index.html",
+    "rsc": "assets/next-data/fr/partners/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/partners/employers": {
+    "html": "html/fr/partners/employers/index.html",
+    "rsc": "assets/next-data/fr/partners/employers/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/partners/network": {
+    "html": "html/fr/partners/network/index.html",
+    "rsc": "assets/next-data/fr/partners/network/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/portal/login": {
+    "html": "html/fr/portal/login/index.html",
+    "status": 404
+  },
+  "/fr/privacy-policy": {
+    "html": "html/fr/privacy-policy/index.html",
+    "rsc": "assets/next-data/fr/privacy-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/refund-policy": {
+    "html": "html/fr/refund-policy/index.html",
+    "rsc": "assets/next-data/fr/refund-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team": {
+    "html": "html/fr/team/index.html",
+    "rsc": "assets/next-data/fr/team/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/abdul-majeed-olanrewaju-junaid": {
+    "html": "html/fr/team/abdul-majeed-olanrewaju-junaid/index.html",
+    "rsc": "assets/next-data/fr/team/abdul-majeed-olanrewaju-junaid/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/alexandra-donchenko": {
+    "html": "html/fr/team/alexandra-donchenko/index.html",
+    "rsc": "assets/next-data/fr/team/alexandra-donchenko/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/anastasiia-butkova": {
+    "html": "html/fr/team/anastasiia-butkova/index.html",
+    "rsc": "assets/next-data/fr/team/anastasiia-butkova/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/andriy-ponomarenko": {
+    "html": "html/fr/team/andriy-ponomarenko/index.html",
+    "rsc": "assets/next-data/fr/team/andriy-ponomarenko/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/bale-adela-alembo": {
+    "html": "html/fr/team/bale-adela-alembo/index.html",
+    "rsc": "assets/next-data/fr/team/bale-adela-alembo/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/blessing-emmanuel": {
+    "html": "html/fr/team/blessing-emmanuel/index.html",
+    "rsc": "assets/next-data/fr/team/blessing-emmanuel/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/dana-matata": {
+    "html": "html/fr/team/dana-matata/index.html",
+    "rsc": "assets/next-data/fr/team/dana-matata/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/danylo-kulakov": {
+    "html": "html/fr/team/danylo-kulakov/index.html",
+    "rsc": "assets/next-data/fr/team/danylo-kulakov/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/daryna-yakymenko": {
+    "html": "html/fr/team/daryna-yakymenko/index.html",
+    "rsc": "assets/next-data/fr/team/daryna-yakymenko/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/desmond-danso": {
+    "html": "html/fr/team/desmond-danso/index.html",
+    "rsc": "assets/next-data/fr/team/desmond-danso/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/elmira-petrovska": {
+    "html": "html/fr/team/elmira-petrovska/index.html",
+    "rsc": "assets/next-data/fr/team/elmira-petrovska/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/evheniy-petrovskyi": {
+    "html": "html/fr/team/evheniy-petrovskyi/index.html",
+    "rsc": "assets/next-data/fr/team/evheniy-petrovskyi/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/georges-bou-karim": {
+    "html": "html/fr/team/georges-bou-karim/index.html",
+    "rsc": "assets/next-data/fr/team/georges-bou-karim/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/gleb-petrovskiy": {
+    "html": "html/fr/team/gleb-petrovskiy/index.html",
+    "rsc": "assets/next-data/fr/team/gleb-petrovskiy/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/iwu-declan-ikechukwu": {
+    "html": "html/fr/team/iwu-declan-ikechukwu/index.html",
+    "rsc": "assets/next-data/fr/team/iwu-declan-ikechukwu/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/john-martey-adjanor": {
+    "html": "html/fr/team/john-martey-adjanor/index.html",
+    "rsc": "assets/next-data/fr/team/john-martey-adjanor/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/joy-ojonuyo-emmanuel": {
+    "html": "html/fr/team/joy-ojonuyo-emmanuel/index.html",
+    "rsc": "assets/next-data/fr/team/joy-ojonuyo-emmanuel/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/karim-bukarim": {
+    "html": "html/fr/team/karim-bukarim/index.html",
+    "rsc": "assets/next-data/fr/team/karim-bukarim/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/kateryna-shevchuk": {
+    "html": "html/fr/team/kateryna-shevchuk/index.html",
+    "rsc": "assets/next-data/fr/team/kateryna-shevchuk/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/kelvin-adjei": {
+    "html": "html/fr/team/kelvin-adjei/index.html",
+    "rsc": "assets/next-data/fr/team/kelvin-adjei/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/kelvin-ebi-alador": {
+    "html": "html/fr/team/kelvin-ebi-alador/index.html",
+    "rsc": "assets/next-data/fr/team/kelvin-ebi-alador/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/layomi-busola-adesina": {
+    "html": "html/fr/team/layomi-busola-adesina/index.html",
+    "rsc": "assets/next-data/fr/team/layomi-busola-adesina/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/maksym-holovatyi": {
+    "html": "html/fr/team/maksym-holovatyi/index.html",
+    "rsc": "assets/next-data/fr/team/maksym-holovatyi/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/marina-malygina": {
+    "html": "html/fr/team/marina-malygina/index.html",
+    "rsc": "assets/next-data/fr/team/marina-malygina/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/md-emdadur-rahman": {
+    "html": "html/fr/team/md-emdadur-rahman/index.html",
+    "rsc": "assets/next-data/fr/team/md-emdadur-rahman/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/richardson-effah": {
+    "html": "html/fr/team/richardson-effah/index.html",
+    "rsc": "assets/next-data/fr/team/richardson-effah/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/rosemary-ansa": {
+    "html": "html/fr/team/rosemary-ansa/index.html",
+    "rsc": "assets/next-data/fr/team/rosemary-ansa/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/tatiana-topchii": {
+    "html": "html/fr/team/tatiana-topchii/index.html",
+    "rsc": "assets/next-data/fr/team/tatiana-topchii/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/tetiana-donkohlova": {
+    "html": "html/fr/team/tetiana-donkohlova/index.html",
+    "rsc": "assets/next-data/fr/team/tetiana-donkohlova/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/tetyana-romashova": {
+    "html": "html/fr/team/tetyana-romashova/index.html",
+    "rsc": "assets/next-data/fr/team/tetyana-romashova/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/viktoriya-danyliuk": {
+    "html": "html/fr/team/viktoriya-danyliuk/index.html",
+    "rsc": "assets/next-data/fr/team/viktoriya-danyliuk/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/william-kwasi-asare": {
+    "html": "html/fr/team/william-kwasi-asare/index.html",
+    "rsc": "assets/next-data/fr/team/william-kwasi-asare/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/team/yevheniy-valko": {
+    "html": "html/fr/team/yevheniy-valko/index.html",
+    "rsc": "assets/next-data/fr/team/yevheniy-valko/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/terms": {
+    "html": "html/fr/terms/index.html",
+    "rsc": "assets/next-data/fr/terms/route.rsc.gz",
+    "status": 200
+  },
+  "/fr/verify": {
+    "html": "html/fr/verify/index.html",
+    "rsc": "assets/next-data/fr/verify/route.rsc.gz",
+    "status": 200
+  },
+  "/free-assessment": {
+    "html": "html/free-assessment/index.html",
+    "rsc": "assets/next-data/free-assessment/route.rsc.gz",
+    "status": 200
+  },
+  "/how-it-works": {
+    "html": "html/how-it-works/index.html",
+    "status": 404
+  },
+  "/jobs": {
+    "html": "html/jobs/index.html",
+    "rsc": "assets/next-data/jobs/route.rsc.gz",
+    "status": 200
+  },
+  "/legal": {
+    "html": "html/legal/index.html",
+    "rsc": "assets/next-data/legal/route.rsc.gz",
+    "status": 200
+  },
+  "/markets/ghana": {
+    "html": "html/markets/ghana/index.html",
+    "rsc": "assets/next-data/markets/ghana/route.rsc.gz",
+    "status": 200
+  },
+  "/markets/kenya-uganda": {
+    "html": "html/markets/kenya-uganda/index.html",
+    "rsc": "assets/next-data/markets/kenya-uganda/route.rsc.gz",
+    "status": 200
+  },
+  "/markets/nigeria": {
+    "html": "html/markets/nigeria/index.html",
+    "rsc": "assets/next-data/markets/nigeria/route.rsc.gz",
+    "status": 200
+  },
+  "/markets/philippines": {
+    "html": "html/markets/philippines/index.html",
+    "rsc": "assets/next-data/markets/philippines/route.rsc.gz",
+    "status": 200
+  },
+  "/markets/rwanda": {
+    "html": "html/markets/rwanda/index.html",
+    "rsc": "assets/next-data/markets/rwanda/route.rsc.gz",
+    "status": 200
+  },
+  "/markets/south-africa": {
+    "html": "html/markets/south-africa/index.html",
+    "rsc": "assets/next-data/markets/south-africa/route.rsc.gz",
+    "status": 200
+  },
+  "/markets/tanzania": {
+    "html": "html/markets/tanzania/index.html",
+    "rsc": "assets/next-data/markets/tanzania/route.rsc.gz",
+    "status": 200
+  },
+  "/markets/zimbabwe": {
+    "html": "html/markets/zimbabwe/index.html",
+    "rsc": "assets/next-data/markets/zimbabwe/route.rsc.gz",
+    "status": 200
+  },
+  "/offices": {
+    "html": "html/offices/index.html",
+    "rsc": "assets/next-data/offices/route.rsc.gz",
+    "status": 200
+  },
+  "/partners": {
+    "html": "html/partners/index.html",
+    "rsc": "assets/next-data/partners/route.rsc.gz",
+    "status": 200
+  },
+  "/partners/employers": {
+    "html": "html/partners/employers/index.html",
+    "rsc": "assets/next-data/partners/employers/route.rsc.gz",
+    "status": 200
+  },
+  "/partners/network": {
+    "html": "html/partners/network/index.html",
+    "rsc": "assets/next-data/partners/network/route.rsc.gz",
+    "status": 200
+  },
+  "/portal/forgot-password": {
+    "html": "html/portal/forgot-password/index.html",
+    "rsc": "assets/next-data/portal/forgot-password/route.rsc.gz",
+    "status": 200
+  },
+  "/portal/login": {
+    "html": "html/portal/login/index.html",
+    "rsc": "assets/next-data/portal/login/route.rsc.gz",
+    "status": 200
+  },
+  "/portal/register": {
+    "html": "html/portal/register/index.html",
+    "rsc": "assets/next-data/portal/register/route.rsc.gz",
+    "status": 200
+  },
+  "/pricing": {
+    "html": "html/pricing/index.html",
+    "status": 404
+  },
+  "/privacy-policy": {
+    "html": "html/privacy-policy/index.html",
+    "rsc": "assets/next-data/privacy-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/refund-policy": {
+    "html": "html/refund-policy/index.html",
+    "rsc": "assets/next-data/refund-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/team": {
+    "html": "html/team/index.html",
+    "rsc": "assets/next-data/team/route.rsc.gz",
+    "status": 200
+  },
+  "/team/abdul-majeed-olanrewaju-junaid": {
+    "html": "html/team/abdul-majeed-olanrewaju-junaid/index.html",
+    "rsc": "assets/next-data/team/abdul-majeed-olanrewaju-junaid/route.rsc.gz",
+    "status": 200
+  },
+  "/team/alexandra-donchenko": {
+    "html": "html/team/alexandra-donchenko/index.html",
+    "rsc": "assets/next-data/team/alexandra-donchenko/route.rsc.gz",
+    "status": 200
+  },
+  "/team/anastasiia-butkova": {
+    "html": "html/team/anastasiia-butkova/index.html",
+    "rsc": "assets/next-data/team/anastasiia-butkova/route.rsc.gz",
+    "status": 200
+  },
+  "/team/andriy-ponomarenko": {
+    "html": "html/team/andriy-ponomarenko/index.html",
+    "rsc": "assets/next-data/team/andriy-ponomarenko/route.rsc.gz",
+    "status": 200
+  },
+  "/team/bale-adela-alembo": {
+    "html": "html/team/bale-adela-alembo/index.html",
+    "rsc": "assets/next-data/team/bale-adela-alembo/route.rsc.gz",
+    "status": 200
+  },
+  "/team/blessing-emmanuel": {
+    "html": "html/team/blessing-emmanuel/index.html",
+    "rsc": "assets/next-data/team/blessing-emmanuel/route.rsc.gz",
+    "status": 200
+  },
+  "/team/dana-matata": {
+    "html": "html/team/dana-matata/index.html",
+    "rsc": "assets/next-data/team/dana-matata/route.rsc.gz",
+    "status": 200
+  },
+  "/team/danylo-kulakov": {
+    "html": "html/team/danylo-kulakov/index.html",
+    "rsc": "assets/next-data/team/danylo-kulakov/route.rsc.gz",
+    "status": 200
+  },
+  "/team/daryna-yakymenko": {
+    "html": "html/team/daryna-yakymenko/index.html",
+    "rsc": "assets/next-data/team/daryna-yakymenko/route.rsc.gz",
+    "status": 200
+  },
+  "/team/desmond-danso": {
+    "html": "html/team/desmond-danso/index.html",
+    "rsc": "assets/next-data/team/desmond-danso/route.rsc.gz",
+    "status": 200
+  },
+  "/team/elmira-petrovska": {
+    "html": "html/team/elmira-petrovska/index.html",
+    "rsc": "assets/next-data/team/elmira-petrovska/route.rsc.gz",
+    "status": 200
+  },
+  "/team/evheniy-petrovskyi": {
+    "html": "html/team/evheniy-petrovskyi/index.html",
+    "rsc": "assets/next-data/team/evheniy-petrovskyi/route.rsc.gz",
+    "status": 200
+  },
+  "/team/georges-bou-karim": {
+    "html": "html/team/georges-bou-karim/index.html",
+    "rsc": "assets/next-data/team/georges-bou-karim/route.rsc.gz",
+    "status": 200
+  },
+  "/team/gleb-petrovskiy": {
+    "html": "html/team/gleb-petrovskiy/index.html",
+    "rsc": "assets/next-data/team/gleb-petrovskiy/route.rsc.gz",
+    "status": 200
+  },
+  "/team/iwu-declan-ikechukwu": {
+    "html": "html/team/iwu-declan-ikechukwu/index.html",
+    "rsc": "assets/next-data/team/iwu-declan-ikechukwu/route.rsc.gz",
+    "status": 200
+  },
+  "/team/john-martey-adjanor": {
+    "html": "html/team/john-martey-adjanor/index.html",
+    "rsc": "assets/next-data/team/john-martey-adjanor/route.rsc.gz",
+    "status": 200
+  },
+  "/team/joy-ojonuyo-emmanuel": {
+    "html": "html/team/joy-ojonuyo-emmanuel/index.html",
+    "rsc": "assets/next-data/team/joy-ojonuyo-emmanuel/route.rsc.gz",
+    "status": 200
+  },
+  "/team/karim-bukarim": {
+    "html": "html/team/karim-bukarim/index.html",
+    "rsc": "assets/next-data/team/karim-bukarim/route.rsc.gz",
+    "status": 200
+  },
+  "/team/kateryna-shevchuk": {
+    "html": "html/team/kateryna-shevchuk/index.html",
+    "rsc": "assets/next-data/team/kateryna-shevchuk/route.rsc.gz",
+    "status": 200
+  },
+  "/team/kelvin-adjei": {
+    "html": "html/team/kelvin-adjei/index.html",
+    "rsc": "assets/next-data/team/kelvin-adjei/route.rsc.gz",
+    "status": 200
+  },
+  "/team/kelvin-ebi-alador": {
+    "html": "html/team/kelvin-ebi-alador/index.html",
+    "rsc": "assets/next-data/team/kelvin-ebi-alador/route.rsc.gz",
+    "status": 200
+  },
+  "/team/layomi-busola-adesina": {
+    "html": "html/team/layomi-busola-adesina/index.html",
+    "rsc": "assets/next-data/team/layomi-busola-adesina/route.rsc.gz",
+    "status": 200
+  },
+  "/team/maksym-holovatyi": {
+    "html": "html/team/maksym-holovatyi/index.html",
+    "rsc": "assets/next-data/team/maksym-holovatyi/route.rsc.gz",
+    "status": 200
+  },
+  "/team/marina-malygina": {
+    "html": "html/team/marina-malygina/index.html",
+    "rsc": "assets/next-data/team/marina-malygina/route.rsc.gz",
+    "status": 200
+  },
+  "/team/md-emdadur-rahman": {
+    "html": "html/team/md-emdadur-rahman/index.html",
+    "rsc": "assets/next-data/team/md-emdadur-rahman/route.rsc.gz",
+    "status": 200
+  },
+  "/team/richardson-effah": {
+    "html": "html/team/richardson-effah/index.html",
+    "rsc": "assets/next-data/team/richardson-effah/route.rsc.gz",
+    "status": 200
+  },
+  "/team/rosemary-ansa": {
+    "html": "html/team/rosemary-ansa/index.html",
+    "rsc": "assets/next-data/team/rosemary-ansa/route.rsc.gz",
+    "status": 200
+  },
+  "/team/tatiana-topchii": {
+    "html": "html/team/tatiana-topchii/index.html",
+    "rsc": "assets/next-data/team/tatiana-topchii/route.rsc.gz",
+    "status": 200
+  },
+  "/team/tetiana-donkohlova": {
+    "html": "html/team/tetiana-donkohlova/index.html",
+    "rsc": "assets/next-data/team/tetiana-donkohlova/route.rsc.gz",
+    "status": 200
+  },
+  "/team/tetyana-romashova": {
+    "html": "html/team/tetyana-romashova/index.html",
+    "rsc": "assets/next-data/team/tetyana-romashova/route.rsc.gz",
+    "status": 200
+  },
+  "/team/viktoriya-danyliuk": {
+    "html": "html/team/viktoriya-danyliuk/index.html",
+    "rsc": "assets/next-data/team/viktoriya-danyliuk/route.rsc.gz",
+    "status": 200
+  },
+  "/team/william-kwasi-asare": {
+    "html": "html/team/william-kwasi-asare/index.html",
+    "rsc": "assets/next-data/team/william-kwasi-asare/route.rsc.gz",
+    "status": 200
+  },
+  "/team/yevheniy-valko": {
+    "html": "html/team/yevheniy-valko/index.html",
+    "rsc": "assets/next-data/team/yevheniy-valko/route.rsc.gz",
+    "status": 200
+  },
+  "/terms": {
+    "html": "html/terms/index.html",
+    "rsc": "assets/next-data/terms/route.rsc.gz",
+    "status": 200
+  },
+  "/tl": {
+    "html": "html/tl/index.html",
+    "rsc": "assets/next-data/tl/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/about": {
+    "html": "html/tl/about/index.html",
+    "rsc": "assets/next-data/tl/about/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/anti-fraud-policy": {
+    "html": "html/tl/anti-fraud-policy/index.html",
+    "rsc": "assets/next-data/tl/anti-fraud-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/app": {
+    "html": "html/tl/app/index.html",
+    "rsc": "assets/next-data/tl/app/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog": {
+    "html": "html/tl/blog/index.html",
+    "rsc": "assets/next-data/tl/blog/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/albania-work-visa-2026": {
+    "html": "html/tl/blog/albania-work-visa-2026/index.html",
+    "rsc": "assets/next-data/tl/blog/albania-work-visa-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/family-reunification-europe-guide": {
+    "html": "html/tl/blog/family-reunification-europe-guide/index.html",
+    "rsc": "assets/next-data/tl/blog/family-reunification-europe-guide/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/first-7-days-in-poland-what-to-expect": {
+    "html": "html/tl/blog/first-7-days-in-poland-what-to-expect/index.html",
+    "rsc": "assets/next-data/tl/blog/first-7-days-in-poland-what-to-expect/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/first-month-working-in-poland": {
+    "html": "html/tl/blog/first-month-working-in-poland/index.html",
+    "rsc": "assets/next-data/tl/blog/first-month-working-in-poland/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/from-lagos-to-warsaw-chinedu-story": {
+    "html": "html/tl/blog/from-lagos-to-warsaw-chinedu-story/index.html",
+    "rsc": "assets/next-data/tl/blog/from-lagos-to-warsaw-chinedu-story/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/how-to-spot-fake-recruitment-agencies": {
+    "html": "html/tl/blog/how-to-spot-fake-recruitment-agencies/index.html",
+    "rsc": "assets/next-data/tl/blog/how-to-spot-fake-recruitment-agencies/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/poland-immigration-rules-2025-2026": {
+    "html": "html/tl/blog/poland-immigration-rules-2025-2026/index.html",
+    "rsc": "assets/next-data/tl/blog/poland-immigration-rules-2025-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/poland-vs-serbia-vs-albania-comparison": {
+    "html": "html/tl/blog/poland-vs-serbia-vs-albania-comparison/index.html",
+    "rsc": "assets/next-data/tl/blog/poland-vs-serbia-vs-albania-comparison/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/real-cost-of-working-in-europe-earn-and-spend": {
+    "html": "html/tl/blog/real-cost-of-working-in-europe-earn-and-spend/index.html",
+    "rsc": "assets/next-data/tl/blog/real-cost-of-working-in-europe-earn-and-spend/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/salary-guide-poland-2026": {
+    "html": "html/tl/blog/salary-guide-poland-2026/index.html",
+    "rsc": "assets/next-data/tl/blog/salary-guide-poland-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/scam-warning": {
+    "html": "html/tl/blog/scam-warning/index.html",
+    "rsc": "assets/next-data/tl/blog/scam-warning/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/serbia-19-day-work-permit": {
+    "html": "html/tl/blog/serbia-19-day-work-permit/index.html",
+    "rsc": "assets/next-data/tl/blog/serbia-19-day-work-permit/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/success-stories": {
+    "html": "html/tl/blog/success-stories/index.html",
+    "rsc": "assets/next-data/tl/blog/success-stories/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/top-5-industries-hiring-foreign-workers-europe": {
+    "html": "html/tl/blog/top-5-industries-hiring-foreign-workers-europe/index.html",
+    "rsc": "assets/next-data/tl/blog/top-5-industries-hiring-foreign-workers-europe/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/what-is-kraz-license": {
+    "html": "html/tl/blog/what-is-kraz-license/index.html",
+    "rsc": "assets/next-data/tl/blog/what-is-kraz-license/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/work-permit-poland-2026-guide": {
+    "html": "html/tl/blog/work-permit-poland-2026-guide/index.html",
+    "rsc": "assets/next-data/tl/blog/work-permit-poland-2026-guide/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/work-visa-documents-checklist": {
+    "html": "html/tl/blog/work-visa-documents-checklist/index.html",
+    "rsc": "assets/next-data/tl/blog/work-visa-documents-checklist/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/work-visa-rejection-mistakes": {
+    "html": "html/tl/blog/work-visa-rejection-mistakes/index.html",
+    "rsc": "assets/next-data/tl/blog/work-visa-rejection-mistakes/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/blog/working-in-serbia-2026": {
+    "html": "html/tl/blog/working-in-serbia-2026/index.html",
+    "rsc": "assets/next-data/tl/blog/working-in-serbia-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/careers": {
+    "html": "html/tl/careers/index.html",
+    "rsc": "assets/next-data/tl/careers/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/contact": {
+    "html": "html/tl/contact/index.html",
+    "rsc": "assets/next-data/tl/contact/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/cookie-policy": {
+    "html": "html/tl/cookie-policy/index.html",
+    "rsc": "assets/next-data/tl/cookie-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/countries/albania": {
+    "html": "html/tl/countries/albania/index.html",
+    "rsc": "assets/next-data/tl/countries/albania/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/countries/lithuania": {
+    "html": "html/tl/countries/lithuania/index.html",
+    "rsc": "assets/next-data/tl/countries/lithuania/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/countries/moldova": {
+    "html": "html/tl/countries/moldova/index.html",
+    "rsc": "assets/next-data/tl/countries/moldova/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/countries/poland": {
+    "html": "html/tl/countries/poland/index.html",
+    "rsc": "assets/next-data/tl/countries/poland/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/countries/serbia": {
+    "html": "html/tl/countries/serbia/index.html",
+    "rsc": "assets/next-data/tl/countries/serbia/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/countries/ukraine": {
+    "html": "html/tl/countries/ukraine/index.html",
+    "rsc": "assets/next-data/tl/countries/ukraine/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/disclaimer": {
+    "html": "html/tl/disclaimer/index.html",
+    "rsc": "assets/next-data/tl/disclaimer/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/document-checklist": {
+    "html": "html/tl/document-checklist/index.html",
+    "rsc": "assets/next-data/tl/document-checklist/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/faq": {
+    "html": "html/tl/faq/index.html",
+    "rsc": "assets/next-data/tl/faq/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/free-assessment": {
+    "html": "html/tl/free-assessment/index.html",
+    "rsc": "assets/next-data/tl/free-assessment/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/jobs": {
+    "html": "html/tl/jobs/index.html",
+    "rsc": "assets/next-data/tl/jobs/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/legal": {
+    "html": "html/tl/legal/index.html",
+    "rsc": "assets/next-data/tl/legal/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/markets/ghana": {
+    "html": "html/tl/markets/ghana/index.html",
+    "rsc": "assets/next-data/tl/markets/ghana/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/markets/kenya-uganda": {
+    "html": "html/tl/markets/kenya-uganda/index.html",
+    "rsc": "assets/next-data/tl/markets/kenya-uganda/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/markets/nigeria": {
+    "html": "html/tl/markets/nigeria/index.html",
+    "rsc": "assets/next-data/tl/markets/nigeria/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/markets/philippines": {
+    "html": "html/tl/markets/philippines/index.html",
+    "rsc": "assets/next-data/tl/markets/philippines/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/markets/rwanda": {
+    "html": "html/tl/markets/rwanda/index.html",
+    "rsc": "assets/next-data/tl/markets/rwanda/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/markets/south-africa": {
+    "html": "html/tl/markets/south-africa/index.html",
+    "rsc": "assets/next-data/tl/markets/south-africa/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/markets/tanzania": {
+    "html": "html/tl/markets/tanzania/index.html",
+    "rsc": "assets/next-data/tl/markets/tanzania/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/markets/zimbabwe": {
+    "html": "html/tl/markets/zimbabwe/index.html",
+    "rsc": "assets/next-data/tl/markets/zimbabwe/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/offices": {
+    "html": "html/tl/offices/index.html",
+    "rsc": "assets/next-data/tl/offices/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/partners": {
+    "html": "html/tl/partners/index.html",
+    "rsc": "assets/next-data/tl/partners/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/partners/employers": {
+    "html": "html/tl/partners/employers/index.html",
+    "rsc": "assets/next-data/tl/partners/employers/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/partners/network": {
+    "html": "html/tl/partners/network/index.html",
+    "rsc": "assets/next-data/tl/partners/network/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/portal/login": {
+    "html": "html/tl/portal/login/index.html",
+    "status": 404
+  },
+  "/tl/privacy-policy": {
+    "html": "html/tl/privacy-policy/index.html",
+    "rsc": "assets/next-data/tl/privacy-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/refund-policy": {
+    "html": "html/tl/refund-policy/index.html",
+    "rsc": "assets/next-data/tl/refund-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team": {
+    "html": "html/tl/team/index.html",
+    "rsc": "assets/next-data/tl/team/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/abdul-majeed-olanrewaju-junaid": {
+    "html": "html/tl/team/abdul-majeed-olanrewaju-junaid/index.html",
+    "rsc": "assets/next-data/tl/team/abdul-majeed-olanrewaju-junaid/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/alexandra-donchenko": {
+    "html": "html/tl/team/alexandra-donchenko/index.html",
+    "rsc": "assets/next-data/tl/team/alexandra-donchenko/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/anastasiia-butkova": {
+    "html": "html/tl/team/anastasiia-butkova/index.html",
+    "rsc": "assets/next-data/tl/team/anastasiia-butkova/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/andriy-ponomarenko": {
+    "html": "html/tl/team/andriy-ponomarenko/index.html",
+    "rsc": "assets/next-data/tl/team/andriy-ponomarenko/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/bale-adela-alembo": {
+    "html": "html/tl/team/bale-adela-alembo/index.html",
+    "rsc": "assets/next-data/tl/team/bale-adela-alembo/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/blessing-emmanuel": {
+    "html": "html/tl/team/blessing-emmanuel/index.html",
+    "rsc": "assets/next-data/tl/team/blessing-emmanuel/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/dana-matata": {
+    "html": "html/tl/team/dana-matata/index.html",
+    "rsc": "assets/next-data/tl/team/dana-matata/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/danylo-kulakov": {
+    "html": "html/tl/team/danylo-kulakov/index.html",
+    "rsc": "assets/next-data/tl/team/danylo-kulakov/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/daryna-yakymenko": {
+    "html": "html/tl/team/daryna-yakymenko/index.html",
+    "rsc": "assets/next-data/tl/team/daryna-yakymenko/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/desmond-danso": {
+    "html": "html/tl/team/desmond-danso/index.html",
+    "rsc": "assets/next-data/tl/team/desmond-danso/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/elmira-petrovska": {
+    "html": "html/tl/team/elmira-petrovska/index.html",
+    "rsc": "assets/next-data/tl/team/elmira-petrovska/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/evheniy-petrovskyi": {
+    "html": "html/tl/team/evheniy-petrovskyi/index.html",
+    "rsc": "assets/next-data/tl/team/evheniy-petrovskyi/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/georges-bou-karim": {
+    "html": "html/tl/team/georges-bou-karim/index.html",
+    "rsc": "assets/next-data/tl/team/georges-bou-karim/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/gleb-petrovskiy": {
+    "html": "html/tl/team/gleb-petrovskiy/index.html",
+    "rsc": "assets/next-data/tl/team/gleb-petrovskiy/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/iwu-declan-ikechukwu": {
+    "html": "html/tl/team/iwu-declan-ikechukwu/index.html",
+    "rsc": "assets/next-data/tl/team/iwu-declan-ikechukwu/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/john-martey-adjanor": {
+    "html": "html/tl/team/john-martey-adjanor/index.html",
+    "rsc": "assets/next-data/tl/team/john-martey-adjanor/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/joy-ojonuyo-emmanuel": {
+    "html": "html/tl/team/joy-ojonuyo-emmanuel/index.html",
+    "rsc": "assets/next-data/tl/team/joy-ojonuyo-emmanuel/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/karim-bukarim": {
+    "html": "html/tl/team/karim-bukarim/index.html",
+    "rsc": "assets/next-data/tl/team/karim-bukarim/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/kateryna-shevchuk": {
+    "html": "html/tl/team/kateryna-shevchuk/index.html",
+    "rsc": "assets/next-data/tl/team/kateryna-shevchuk/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/kelvin-adjei": {
+    "html": "html/tl/team/kelvin-adjei/index.html",
+    "rsc": "assets/next-data/tl/team/kelvin-adjei/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/kelvin-ebi-alador": {
+    "html": "html/tl/team/kelvin-ebi-alador/index.html",
+    "rsc": "assets/next-data/tl/team/kelvin-ebi-alador/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/layomi-busola-adesina": {
+    "html": "html/tl/team/layomi-busola-adesina/index.html",
+    "rsc": "assets/next-data/tl/team/layomi-busola-adesina/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/maksym-holovatyi": {
+    "html": "html/tl/team/maksym-holovatyi/index.html",
+    "rsc": "assets/next-data/tl/team/maksym-holovatyi/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/marina-malygina": {
+    "html": "html/tl/team/marina-malygina/index.html",
+    "rsc": "assets/next-data/tl/team/marina-malygina/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/md-emdadur-rahman": {
+    "html": "html/tl/team/md-emdadur-rahman/index.html",
+    "rsc": "assets/next-data/tl/team/md-emdadur-rahman/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/richardson-effah": {
+    "html": "html/tl/team/richardson-effah/index.html",
+    "rsc": "assets/next-data/tl/team/richardson-effah/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/rosemary-ansa": {
+    "html": "html/tl/team/rosemary-ansa/index.html",
+    "rsc": "assets/next-data/tl/team/rosemary-ansa/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/tatiana-topchii": {
+    "html": "html/tl/team/tatiana-topchii/index.html",
+    "rsc": "assets/next-data/tl/team/tatiana-topchii/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/tetiana-donkohlova": {
+    "html": "html/tl/team/tetiana-donkohlova/index.html",
+    "rsc": "assets/next-data/tl/team/tetiana-donkohlova/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/tetyana-romashova": {
+    "html": "html/tl/team/tetyana-romashova/index.html",
+    "rsc": "assets/next-data/tl/team/tetyana-romashova/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/viktoriya-danyliuk": {
+    "html": "html/tl/team/viktoriya-danyliuk/index.html",
+    "rsc": "assets/next-data/tl/team/viktoriya-danyliuk/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/william-kwasi-asare": {
+    "html": "html/tl/team/william-kwasi-asare/index.html",
+    "rsc": "assets/next-data/tl/team/william-kwasi-asare/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/team/yevheniy-valko": {
+    "html": "html/tl/team/yevheniy-valko/index.html",
+    "rsc": "assets/next-data/tl/team/yevheniy-valko/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/terms": {
+    "html": "html/tl/terms/index.html",
+    "rsc": "assets/next-data/tl/terms/route.rsc.gz",
+    "status": 200
+  },
+  "/tl/verify": {
+    "html": "html/tl/verify/index.html",
+    "rsc": "assets/next-data/tl/verify/route.rsc.gz",
+    "status": 200
+  },
+  "/uk": {
+    "html": "html/uk/index.html",
+    "rsc": "assets/next-data/uk/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/about": {
+    "html": "html/uk/about/index.html",
+    "rsc": "assets/next-data/uk/about/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/anti-fraud-policy": {
+    "html": "html/uk/anti-fraud-policy/index.html",
+    "rsc": "assets/next-data/uk/anti-fraud-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/app": {
+    "html": "html/uk/app/index.html",
+    "rsc": "assets/next-data/uk/app/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog": {
+    "html": "html/uk/blog/index.html",
+    "rsc": "assets/next-data/uk/blog/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/albania-work-visa-2026": {
+    "html": "html/uk/blog/albania-work-visa-2026/index.html",
+    "rsc": "assets/next-data/uk/blog/albania-work-visa-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/family-reunification-europe-guide": {
+    "html": "html/uk/blog/family-reunification-europe-guide/index.html",
+    "rsc": "assets/next-data/uk/blog/family-reunification-europe-guide/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/first-7-days-in-poland-what-to-expect": {
+    "html": "html/uk/blog/first-7-days-in-poland-what-to-expect/index.html",
+    "rsc": "assets/next-data/uk/blog/first-7-days-in-poland-what-to-expect/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/first-month-working-in-poland": {
+    "html": "html/uk/blog/first-month-working-in-poland/index.html",
+    "rsc": "assets/next-data/uk/blog/first-month-working-in-poland/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/from-lagos-to-warsaw-chinedu-story": {
+    "html": "html/uk/blog/from-lagos-to-warsaw-chinedu-story/index.html",
+    "rsc": "assets/next-data/uk/blog/from-lagos-to-warsaw-chinedu-story/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/how-to-spot-fake-recruitment-agencies": {
+    "html": "html/uk/blog/how-to-spot-fake-recruitment-agencies/index.html",
+    "rsc": "assets/next-data/uk/blog/how-to-spot-fake-recruitment-agencies/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/poland-immigration-rules-2025-2026": {
+    "html": "html/uk/blog/poland-immigration-rules-2025-2026/index.html",
+    "rsc": "assets/next-data/uk/blog/poland-immigration-rules-2025-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/poland-vs-serbia-vs-albania-comparison": {
+    "html": "html/uk/blog/poland-vs-serbia-vs-albania-comparison/index.html",
+    "rsc": "assets/next-data/uk/blog/poland-vs-serbia-vs-albania-comparison/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/real-cost-of-working-in-europe-earn-and-spend": {
+    "html": "html/uk/blog/real-cost-of-working-in-europe-earn-and-spend/index.html",
+    "rsc": "assets/next-data/uk/blog/real-cost-of-working-in-europe-earn-and-spend/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/salary-guide-poland-2026": {
+    "html": "html/uk/blog/salary-guide-poland-2026/index.html",
+    "rsc": "assets/next-data/uk/blog/salary-guide-poland-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/scam-warning": {
+    "html": "html/uk/blog/scam-warning/index.html",
+    "rsc": "assets/next-data/uk/blog/scam-warning/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/serbia-19-day-work-permit": {
+    "html": "html/uk/blog/serbia-19-day-work-permit/index.html",
+    "rsc": "assets/next-data/uk/blog/serbia-19-day-work-permit/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/success-stories": {
+    "html": "html/uk/blog/success-stories/index.html",
+    "rsc": "assets/next-data/uk/blog/success-stories/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/top-5-industries-hiring-foreign-workers-europe": {
+    "html": "html/uk/blog/top-5-industries-hiring-foreign-workers-europe/index.html",
+    "rsc": "assets/next-data/uk/blog/top-5-industries-hiring-foreign-workers-europe/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/what-is-kraz-license": {
+    "html": "html/uk/blog/what-is-kraz-license/index.html",
+    "rsc": "assets/next-data/uk/blog/what-is-kraz-license/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/work-permit-poland-2026-guide": {
+    "html": "html/uk/blog/work-permit-poland-2026-guide/index.html",
+    "rsc": "assets/next-data/uk/blog/work-permit-poland-2026-guide/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/work-visa-documents-checklist": {
+    "html": "html/uk/blog/work-visa-documents-checklist/index.html",
+    "rsc": "assets/next-data/uk/blog/work-visa-documents-checklist/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/work-visa-rejection-mistakes": {
+    "html": "html/uk/blog/work-visa-rejection-mistakes/index.html",
+    "rsc": "assets/next-data/uk/blog/work-visa-rejection-mistakes/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/blog/working-in-serbia-2026": {
+    "html": "html/uk/blog/working-in-serbia-2026/index.html",
+    "rsc": "assets/next-data/uk/blog/working-in-serbia-2026/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/careers": {
+    "html": "html/uk/careers/index.html",
+    "rsc": "assets/next-data/uk/careers/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/contact": {
+    "html": "html/uk/contact/index.html",
+    "rsc": "assets/next-data/uk/contact/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/cookie-policy": {
+    "html": "html/uk/cookie-policy/index.html",
+    "rsc": "assets/next-data/uk/cookie-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/countries/albania": {
+    "html": "html/uk/countries/albania/index.html",
+    "rsc": "assets/next-data/uk/countries/albania/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/countries/lithuania": {
+    "html": "html/uk/countries/lithuania/index.html",
+    "rsc": "assets/next-data/uk/countries/lithuania/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/countries/moldova": {
+    "html": "html/uk/countries/moldova/index.html",
+    "rsc": "assets/next-data/uk/countries/moldova/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/countries/poland": {
+    "html": "html/uk/countries/poland/index.html",
+    "rsc": "assets/next-data/uk/countries/poland/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/countries/serbia": {
+    "html": "html/uk/countries/serbia/index.html",
+    "rsc": "assets/next-data/uk/countries/serbia/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/countries/ukraine": {
+    "html": "html/uk/countries/ukraine/index.html",
+    "rsc": "assets/next-data/uk/countries/ukraine/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/disclaimer": {
+    "html": "html/uk/disclaimer/index.html",
+    "rsc": "assets/next-data/uk/disclaimer/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/document-checklist": {
+    "html": "html/uk/document-checklist/index.html",
+    "rsc": "assets/next-data/uk/document-checklist/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/faq": {
+    "html": "html/uk/faq/index.html",
+    "rsc": "assets/next-data/uk/faq/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/free-assessment": {
+    "html": "html/uk/free-assessment/index.html",
+    "rsc": "assets/next-data/uk/free-assessment/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/jobs": {
+    "html": "html/uk/jobs/index.html",
+    "rsc": "assets/next-data/uk/jobs/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/legal": {
+    "html": "html/uk/legal/index.html",
+    "rsc": "assets/next-data/uk/legal/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/markets/ghana": {
+    "html": "html/uk/markets/ghana/index.html",
+    "rsc": "assets/next-data/uk/markets/ghana/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/markets/kenya-uganda": {
+    "html": "html/uk/markets/kenya-uganda/index.html",
+    "rsc": "assets/next-data/uk/markets/kenya-uganda/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/markets/nigeria": {
+    "html": "html/uk/markets/nigeria/index.html",
+    "rsc": "assets/next-data/uk/markets/nigeria/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/markets/philippines": {
+    "html": "html/uk/markets/philippines/index.html",
+    "rsc": "assets/next-data/uk/markets/philippines/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/markets/rwanda": {
+    "html": "html/uk/markets/rwanda/index.html",
+    "rsc": "assets/next-data/uk/markets/rwanda/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/markets/south-africa": {
+    "html": "html/uk/markets/south-africa/index.html",
+    "rsc": "assets/next-data/uk/markets/south-africa/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/markets/tanzania": {
+    "html": "html/uk/markets/tanzania/index.html",
+    "rsc": "assets/next-data/uk/markets/tanzania/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/markets/zimbabwe": {
+    "html": "html/uk/markets/zimbabwe/index.html",
+    "rsc": "assets/next-data/uk/markets/zimbabwe/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/offices": {
+    "html": "html/uk/offices/index.html",
+    "rsc": "assets/next-data/uk/offices/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/partners": {
+    "html": "html/uk/partners/index.html",
+    "rsc": "assets/next-data/uk/partners/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/partners/employers": {
+    "html": "html/uk/partners/employers/index.html",
+    "rsc": "assets/next-data/uk/partners/employers/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/partners/network": {
+    "html": "html/uk/partners/network/index.html",
+    "rsc": "assets/next-data/uk/partners/network/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/portal/login": {
+    "html": "html/uk/portal/login/index.html",
+    "status": 404
+  },
+  "/uk/privacy-policy": {
+    "html": "html/uk/privacy-policy/index.html",
+    "rsc": "assets/next-data/uk/privacy-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/refund-policy": {
+    "html": "html/uk/refund-policy/index.html",
+    "rsc": "assets/next-data/uk/refund-policy/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team": {
+    "html": "html/uk/team/index.html",
+    "rsc": "assets/next-data/uk/team/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/abdul-majeed-olanrewaju-junaid": {
+    "html": "html/uk/team/abdul-majeed-olanrewaju-junaid/index.html",
+    "rsc": "assets/next-data/uk/team/abdul-majeed-olanrewaju-junaid/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/alexandra-donchenko": {
+    "html": "html/uk/team/alexandra-donchenko/index.html",
+    "rsc": "assets/next-data/uk/team/alexandra-donchenko/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/anastasiia-butkova": {
+    "html": "html/uk/team/anastasiia-butkova/index.html",
+    "rsc": "assets/next-data/uk/team/anastasiia-butkova/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/andriy-ponomarenko": {
+    "html": "html/uk/team/andriy-ponomarenko/index.html",
+    "rsc": "assets/next-data/uk/team/andriy-ponomarenko/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/bale-adela-alembo": {
+    "html": "html/uk/team/bale-adela-alembo/index.html",
+    "rsc": "assets/next-data/uk/team/bale-adela-alembo/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/blessing-emmanuel": {
+    "html": "html/uk/team/blessing-emmanuel/index.html",
+    "rsc": "assets/next-data/uk/team/blessing-emmanuel/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/dana-matata": {
+    "html": "html/uk/team/dana-matata/index.html",
+    "rsc": "assets/next-data/uk/team/dana-matata/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/danylo-kulakov": {
+    "html": "html/uk/team/danylo-kulakov/index.html",
+    "rsc": "assets/next-data/uk/team/danylo-kulakov/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/daryna-yakymenko": {
+    "html": "html/uk/team/daryna-yakymenko/index.html",
+    "rsc": "assets/next-data/uk/team/daryna-yakymenko/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/desmond-danso": {
+    "html": "html/uk/team/desmond-danso/index.html",
+    "rsc": "assets/next-data/uk/team/desmond-danso/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/elmira-petrovska": {
+    "html": "html/uk/team/elmira-petrovska/index.html",
+    "rsc": "assets/next-data/uk/team/elmira-petrovska/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/evheniy-petrovskyi": {
+    "html": "html/uk/team/evheniy-petrovskyi/index.html",
+    "rsc": "assets/next-data/uk/team/evheniy-petrovskyi/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/georges-bou-karim": {
+    "html": "html/uk/team/georges-bou-karim/index.html",
+    "rsc": "assets/next-data/uk/team/georges-bou-karim/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/gleb-petrovskiy": {
+    "html": "html/uk/team/gleb-petrovskiy/index.html",
+    "rsc": "assets/next-data/uk/team/gleb-petrovskiy/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/iwu-declan-ikechukwu": {
+    "html": "html/uk/team/iwu-declan-ikechukwu/index.html",
+    "rsc": "assets/next-data/uk/team/iwu-declan-ikechukwu/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/john-martey-adjanor": {
+    "html": "html/uk/team/john-martey-adjanor/index.html",
+    "rsc": "assets/next-data/uk/team/john-martey-adjanor/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/joy-ojonuyo-emmanuel": {
+    "html": "html/uk/team/joy-ojonuyo-emmanuel/index.html",
+    "rsc": "assets/next-data/uk/team/joy-ojonuyo-emmanuel/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/karim-bukarim": {
+    "html": "html/uk/team/karim-bukarim/index.html",
+    "rsc": "assets/next-data/uk/team/karim-bukarim/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/kateryna-shevchuk": {
+    "html": "html/uk/team/kateryna-shevchuk/index.html",
+    "rsc": "assets/next-data/uk/team/kateryna-shevchuk/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/kelvin-adjei": {
+    "html": "html/uk/team/kelvin-adjei/index.html",
+    "rsc": "assets/next-data/uk/team/kelvin-adjei/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/kelvin-ebi-alador": {
+    "html": "html/uk/team/kelvin-ebi-alador/index.html",
+    "rsc": "assets/next-data/uk/team/kelvin-ebi-alador/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/layomi-busola-adesina": {
+    "html": "html/uk/team/layomi-busola-adesina/index.html",
+    "rsc": "assets/next-data/uk/team/layomi-busola-adesina/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/maksym-holovatyi": {
+    "html": "html/uk/team/maksym-holovatyi/index.html",
+    "rsc": "assets/next-data/uk/team/maksym-holovatyi/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/marina-malygina": {
+    "html": "html/uk/team/marina-malygina/index.html",
+    "rsc": "assets/next-data/uk/team/marina-malygina/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/md-emdadur-rahman": {
+    "html": "html/uk/team/md-emdadur-rahman/index.html",
+    "rsc": "assets/next-data/uk/team/md-emdadur-rahman/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/richardson-effah": {
+    "html": "html/uk/team/richardson-effah/index.html",
+    "rsc": "assets/next-data/uk/team/richardson-effah/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/rosemary-ansa": {
+    "html": "html/uk/team/rosemary-ansa/index.html",
+    "rsc": "assets/next-data/uk/team/rosemary-ansa/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/tatiana-topchii": {
+    "html": "html/uk/team/tatiana-topchii/index.html",
+    "rsc": "assets/next-data/uk/team/tatiana-topchii/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/tetiana-donkohlova": {
+    "html": "html/uk/team/tetiana-donkohlova/index.html",
+    "rsc": "assets/next-data/uk/team/tetiana-donkohlova/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/tetyana-romashova": {
+    "html": "html/uk/team/tetyana-romashova/index.html",
+    "rsc": "assets/next-data/uk/team/tetyana-romashova/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/viktoriya-danyliuk": {
+    "html": "html/uk/team/viktoriya-danyliuk/index.html",
+    "rsc": "assets/next-data/uk/team/viktoriya-danyliuk/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/william-kwasi-asare": {
+    "html": "html/uk/team/william-kwasi-asare/index.html",
+    "rsc": "assets/next-data/uk/team/william-kwasi-asare/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/team/yevheniy-valko": {
+    "html": "html/uk/team/yevheniy-valko/index.html",
+    "rsc": "assets/next-data/uk/team/yevheniy-valko/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/terms": {
+    "html": "html/uk/terms/index.html",
+    "rsc": "assets/next-data/uk/terms/route.rsc.gz",
+    "status": 200
+  },
+  "/uk/verify": {
+    "html": "html/uk/verify/index.html",
+    "rsc": "assets/next-data/uk/verify/route.rsc.gz",
+    "status": 200
+  },
+  "/verify": {
+    "html": "html/verify/index.html",
+    "rsc": "assets/next-data/verify/route.rsc.gz",
+    "status": 200
+  }
+}

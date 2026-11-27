@@ -1,0 +1,381 @@
+{
+  "home-desktop": {
+    "route": "/",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "live": {
+      "title": "World Wide Services — Recruitment & Immigration Consulting",
+      "dir": "ltr",
+      "h1": "THEALL-IN-ONEAGENCYFORWORKINGINEUROPE 🇪🇺",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 19334.046875
+        },
+        {
+          "x": 0,
+          "y": -1260,
+          "width": 1440,
+          "height": 19334.046875
+        },
+        {
+          "x": 0,
+          "y": -2870,
+          "width": 1440,
+          "height": 19334.046875
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "local": {
+      "title": "World Wide Services — Recruitment & Immigration Consulting",
+      "dir": "ltr",
+      "h1": "THEALL-IN-ONEAGENCYFORWORKINGINEUROPE 🇪🇺",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 19334.046875
+        },
+        {
+          "x": 0,
+          "y": -1260,
+          "width": 1440,
+          "height": 19334.046875
+        },
+        {
+          "x": 0,
+          "y": -2870,
+          "width": 1440,
+          "height": 19334.046875
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "frames": [
+      {
+        "scrollY": 0,
+        "exactPercent": 100.0,
+        "within10Percent": 100.0,
+        "live": "home-desktop-live-0.png",
+        "local": "home-desktop-local-0.png"
+      },
+      {
+        "scrollY": 1260,
+        "exactPercent": 100.0,
+        "within10Percent": 100.0,
+        "live": "home-desktop-live-1260.png",
+        "local": "home-desktop-local-1260.png"
+      },
+      {
+        "scrollY": 2870,
+        "exactPercent": 100.0,
+        "within10Percent": 100.0,
+        "live": "home-desktop-live-2870.png",
+        "local": "home-desktop-local-2870.png"
+      }
+    ]
+  },
+  "home-mobile": {
+    "route": "/",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "live": {
+      "title": "World Wide Services — Recruitment & Immigration Consulting",
+      "dir": "ltr",
+      "h1": "THE ALL-IN-ONE\nAGENCY\nFOR WORKING\nIN EUROPE 🇪🇺",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 14082.515625
+        },
+        {
+          "x": 0,
+          "y": -1450,
+          "width": 390,
+          "height": 14082.515625
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "local": {
+      "title": "World Wide Services — Recruitment & Immigration Consulting",
+      "dir": "ltr",
+      "h1": "THE ALL-IN-ONE\nAGENCY\nFOR WORKING\nIN EUROPE 🇪🇺",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 14082.515625
+        },
+        {
+          "x": 0,
+          "y": -1450,
+          "width": 390,
+          "height": 14082.515625
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "frames": [
+      {
+        "scrollY": 0,
+        "exactPercent": 100.0,
+        "within10Percent": 100.0,
+        "live": "home-mobile-live-0.png",
+        "local": "home-mobile-local-0.png"
+      },
+      {
+        "scrollY": 1450,
+        "exactPercent": 100.0,
+        "within10Percent": 100.0,
+        "live": "home-mobile-live-1450.png",
+        "local": "home-mobile-local-1450.png"
+      }
+    ]
+  },
+  "country-desktop": {
+    "route": "/countries/poland",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "live": {
+      "title": "Work in Poland — Jobs, Permits & Life in Europe's Fastest-Growing Economy",
+      "dir": "ltr",
+      "h1": "WORK IN POLAND — JOBS, PERMITS & LIFE IN EUROPE'S FASTEST-GROWING ECONOMY",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 18435.125
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "local": {
+      "title": "Work in Poland — Jobs, Permits & Life in Europe's Fastest-Growing Economy",
+      "dir": "ltr",
+      "h1": "WORK IN POLAND — JOBS, PERMITS & LIFE IN EUROPE'S FASTEST-GROWING ECONOMY",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 18435.125
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "frames": [
+      {
+        "scrollY": 0,
+        "exactPercent": 100.0,
+        "within10Percent": 100.0,
+        "live": "country-desktop-live-0.png",
+        "local": "country-desktop-local-0.png"
+      }
+    ]
+  },
+  "contact-mobile": {
+    "route": "/contact",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "live": {
+      "title": "Contact Us",
+      "dir": "ltr",
+      "h1": "Start your European journey today",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 5161.125
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "local": {
+      "title": "Contact Us",
+      "dir": "ltr",
+      "h1": "Start your European journey today",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 5161.125
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "frames": [
+      {
+        "scrollY": 0,
+        "exactPercent": 100.0,
+        "within10Percent": 100.0,
+        "live": "contact-mobile-live-0.png",
+        "local": "contact-mobile-local-0.png"
+      }
+    ]
+  },
+  "blog-desktop": {
+    "route": "/blog/work-permit-poland-2026-guide",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "live": {
+      "title": "World Wide Services — Recruitment & Immigration Consulting",
+      "dir": "ltr",
+      "h1": "How to Get a Work Permit in Poland in 2026",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 14589.3125
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "local": {
+      "title": "World Wide Services — Recruitment & Immigration Consulting",
+      "dir": "ltr",
+      "h1": "How to Get a Work Permit in Poland in 2026",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 14589.3125
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "frames": [
+      {
+        "scrollY": 0,
+        "exactPercent": 100.0,
+        "within10Percent": 100.0,
+        "live": "blog-desktop-live-0.png",
+        "local": "blog-desktop-local-0.png"
+      }
+    ]
+  },
+  "blog-matched-source": {
+    "route": "/blog/work-permit-poland-2026-guide",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "live": {
+      "title": "World Wide Services — Recruitment & Immigration Consulting",
+      "dir": "ltr",
+      "h1": "How to Get a Work Permit in Poland in 2026",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 14589.3125
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "local": {
+      "title": "World Wide Services — Recruitment & Immigration Consulting",
+      "dir": "ltr",
+      "h1": "How to Get a Work Permit in Poland in 2026",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 14589.3125
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "frames": [
+      {
+        "scrollY": 0,
+        "exactPercent": 100.0,
+        "within10Percent": 100.0,
+        "live": "blog-matched-source-live-0.png",
+        "local": "blog-matched-source-local-0.png"
+      }
+    ]
+  },
+  "arabic-mobile": {
+    "route": "/ar",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "live": {
+      "title": "World Wide Services — التوظيف واستشارات الهجرة",
+      "dir": "rtl",
+      "h1": "الوكالة\nالشاملة\nللعمل\nفي أوروبا 🇪🇺",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 14647.703125
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "local": {
+      "title": "World Wide Services — التوظيف واستشارات الهجرة",
+      "dir": "rtl",
+      "h1": "الوكالة\nالشاملة\nللعمل\nفي أوروبا 🇪🇺",
+      "body": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 14647.703125
+        }
+      ],
+      "errors": [],
+      "httpErrors": {}
+    },
+    "frames": [
+      {
+        "scrollY": 0,
+        "exactPercent": 100.0,
+        "within10Percent": 100.0,
+        "live": "arabic-mobile-live-0.png",
+        "local": "arabic-mobile-local-0.png"
+      }
+    ]
+  }
+}
